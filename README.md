@@ -1,26 +1,42 @@
 # Hi, I'm Sowmya! 👋
 
-🎓 Information Science & Engineering Student
+🎓 Information Science & Engineering Student at Mangalore Institute of Technology & Engineering (MITE).
 
-📊 Aspiring Data Analyst | Interested in Data Analytics & Business Intelligence
+📊 Aspiring Data Analyst | Interested in Data Analytics, Business Intelligence, and Machine Learning.
 
 ### 💻 Technical Skills
-- Programming: Python, Java
-- Data Analysis: SQL, Excel, Power BI
-- Machine Learning: Random Forest, XGBoost
-- Database: MySQL
+
+- **Programming:** Python, Java, C
+- **Data Analysis:** SQL, Excel, Power BI
+- **Machine Learning:** Scikit-learn, Random Forest, XGBoost
+- **Database:** MySQL
+- **Web Technologies:** HTML, CSS
+- **Tools:** Jupyter Notebook, VS Code
 
 ### 🚀 Featured Project
+
 **Data-Driven Real Estate Valuation and Market Intelligence System Using Predictive Analytics**
 
-An academic project focused on property price prediction, market forecasting and investment analysis using machine learning and predictive analytics.
+A collaborative final-year major project developed by a team of three students.
+
+- Property price prediction using machine learning.
+- Real estate market trend forecasting.
+- Property liquidity analysis.
+- Return on Investment (ROI) analysis.
+
+**Technologies:** Python, Random Forest, XGBoost, ARIMA, LSTM, SQL, Power BI.
+
+🔗 [View Project Repository](https://github.com/sowmyanayak-ai/Data-Driven-Real-Estate-Valuation-and-Market-Intelligence-System-Using-Predictive-Analytics)
 
 ### 🌱 Currently Learning
-- Data Analytics
-- Python for Data Analysis
+
+- Data Analytics and Python for Data Analysis
 - SQL and Data Visualization
+- Power BI and Business Intelligence
 - Machine Learning
 
-### 📫 Connect with me
-- LinkedIn: https://www.linkedin.com/in/sowmya698258299
-- GitHub: https://github.com/sowmyanayak-ai
+### 📫 Connect With Me
+
+- **LinkedIn:** [https://www.linkedin.com/in/sowmya698258299](https://www.linkedin.com/in/sowmya698258299)
+- **GitHub:** [sowmyanayak-ai](https://github.com/sowmyanayak-ai)
+
