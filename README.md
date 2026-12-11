@@ -2,41 +2,46 @@
 
 🎓 Information Science & Engineering Student at Mangalore Institute of Technology & Engineering (MITE).
 
-📊 Aspiring Data Analyst | Interested in Data Analytics, Business Intelligence, and Machine Learning.
+📊 Aspiring Data Analyst interested in Data Analytics, Business Intelligence, and Machine Learning.
 
-### 💻 Technical Skills
+## 💻 Technical Skills
 
 - **Programming:** Python, Java, C
 - **Data Analysis:** SQL, Excel, Power BI
 - **Machine Learning:** Scikit-learn, Random Forest, XGBoost
 - **Database:** MySQL
 - **Web Technologies:** HTML, CSS
-- **Tools:** Jupyter Notebook, VS Code
+- **Tools:** Jupyter Notebook, VS Code, Git, GitHub
 
-### 🚀 Featured Project
+## 🚀 Featured Project
 
-**Data-Driven Real Estate Valuation and Market Intelligence System Using Predictive Analytics**
+### Data-Driven Real Estate Valuation and Market Intelligence System
 
-A collaborative final-year major project developed by a team of three students.
+A collaborative final-year project that uses predictive analytics and machine learning for real estate valuation and market intelligence.
 
-- Property price prediction using machine learning.
-- Real estate market trend forecasting.
-- Property liquidity analysis.
-- Return on Investment (ROI) analysis.
+**Key modules:**
+- Property Price Prediction
+- Market Trend Forecasting
+- Liquidity Analysis
+- Return on Investment (ROI) Evaluation
 
-**Technologies:** Python, Random Forest, XGBoost, ARIMA, LSTM, SQL, Power BI.
+**Technologies:** Python, SQL, Random Forest, XGBoost, ARIMA, LSTM, Power BI.
 
-🔗 [View Project Repository](https://github.com/sowmyanayak-ai/Data-Driven-Real-Estate-Valuation-and-Market-Intelligence-System-Using-Predictive-Analytics)
+[View Project Repository](https://github.com/sowmyanayak-ai/Data-Driven-Real-Estate-Valuation-and-Market-Intelligence-System-Using-Predictive-Analytics)
 
-### 🌱 Currently Learning
+## 🌱 Currently Learning
 
-- Data Analytics and Python for Data Analysis
-- SQL and Data Visualization
-- Power BI and Business Intelligence
+- Data Analytics
+- SQL and Python for data analysis
+- Data Visualization
 - Machine Learning
 
-### 📫 Connect With Me
+## 🤝 Connect With Me
 
-- **LinkedIn:** [https://www.linkedin.com/in/sowmya698258299](https://www.linkedin.com/in/sowmya698258299)
-- **GitHub:** [sowmyanayak-ai](https://github.com/sowmyanayak-ai)
+- **LinkedIn:** https://www.linkedin.com/in/sowmya698258299
+- **GitHub:** https://github.com/sowmyanayak-ai
+
+---
+
+*Interested in learning, building projects, and growing as a data professional.*
 
