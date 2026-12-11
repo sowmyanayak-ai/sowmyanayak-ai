@@ -6,7 +6,7 @@
 
 ## 💻 Technical Skills
 
-- **Programming:** Python, Java, C
+- **Programming:** Python, C
 - **Data Analysis:** SQL, Excel, Power BI
 - **Machine Learning:** Scikit-learn, Random Forest, XGBoost
 - **Database:** MySQL
