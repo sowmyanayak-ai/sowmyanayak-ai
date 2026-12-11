@@ -12,23 +12,15 @@
 - **Database:** MySQL
 - **Web Technologies:** HTML, CSS
 - **Tools:** Jupyter Notebook, VS Code, Git, GitHub
+## 🚀 Featured Projects
 
-## 🚀 Featured Project
+### 🏡 Data-Driven Real Estate Valuation and Market Intelligence System
 
-### Data-Driven Real Estate Valuation and Market Intelligence System
-
-A collaborative final-year project that uses predictive analytics and machine learning for real estate valuation and market intelligence.
-
-**Key modules:**
-- Property Price Prediction
-- Market Trend Forecasting
-- Liquidity Analysis
-- Return on Investment (ROI) Evaluation
-
-**Technologies:** Python, SQL, Random Forest, XGBoost, ARIMA, LSTM, Power BI.
-
-[View Project Repository](https://github.com/sowmyanayak-ai/Data-Driven-Real-Estate-Valuation-and-Market-Intelligence-System-Using-Predictive-Analytics)
-
+- Developed as a collaborative team project.
+- Focuses on property price prediction, market trend forecasting, liquidity analysis, and ROI evaluation.
+- Technologies: Python, Machine Learning, Random Forest, XGBoost, SQL, React, and Node.js.
+- My GitHub repository: [View Project](https://github.com/sowmyanayak-ai/Data-Driven-Real-Estate-Valuation-and-Market-Intelligence-System-Using-Predictive-Analytics)
+- Original team repository: [View Original Repository](https://github.com/Sunidhijoglekar/Data-Driven-Real-Estate-Valuation-and-Market-Intelligence-System-Using-Predictive-Analytics)
 ## 🌱 Currently Learning
 
 - Data Analytics
